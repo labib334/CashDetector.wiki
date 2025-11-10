@@ -39,3 +39,6 @@ The system uses a **trained deep learning model** (via Teachable Machine and Ten
 ---
 
 ## 🧰 Project Structure
+
+![Flow Diagram](images/first.png)
+
